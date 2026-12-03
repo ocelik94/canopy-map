@@ -130,7 +130,7 @@ jobs:
           artifact-name: sbom-ci.spdx.json
 
       - name: Vulnerability scan (grype)
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           image: canopy-map:ci-amd64
           fail-build: true
