@@ -104,7 +104,7 @@ jobs:
           docker load < canopy-map.tar
 
       - name: Vulnerability scan (grype)
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           image: canopy-map:scan-amd64
           fail-build: true
