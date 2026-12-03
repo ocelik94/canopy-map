@@ -123,7 +123,7 @@ jobs:
           exit 1
 
       - name: SBOM (syft)
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: canopy-map:ci-amd64
           format: spdx-json
